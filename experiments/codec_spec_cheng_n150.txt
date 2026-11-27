@@ -1,0 +1,4 @@
+# tag,quality,ckpt_path,family
+vanilla_cheng_q4,4,,cheng
+vanilla_cheng_q5,5,,cheng
+phi_cheng_q4_a2,4,data/codec_finetune/cheng_q4_phi_a2.pth,cheng

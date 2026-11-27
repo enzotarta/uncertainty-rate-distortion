@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Uncertainty as an Underconstrained Axis in Lossy Compression"
+repository-code: "https://github.com/enzotarta/uncertainty-rate-distortion"
+license: MIT
+authors:
+  - family-names: Tartaglione
+    given-names: Enzo
+    affiliation: "LTCI, Télécom Paris, Institut Polytechnique de Paris; CNR-ISASI, Italy"
+preferred-citation:
+  type: conference-paper
+  title: "Uncertainty as an Underconstrained Axis in Lossy Compression"
+  authors:
+    - family-names: Tartaglione
+      given-names: Enzo
+  collection-title: "Advances in Neural Information Processing Systems"
+  url: "https://neurips.cc/virtual/2026/loc/paris/poster/156038"
+  year: 2026

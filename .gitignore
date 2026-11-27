@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+figures/*
+!figures/.gitkeep
+data/voc/
+data/cityscapes/
+data/nyu/
+data/librispeech/
+data/kodak/
+# large files, downloaded by scripts/fetch_assets.sh
+release_assets/
+data/codec_finetune/*.pth
+data/downstream_results/*_U.npz
+data/downstream_results/*_U_300.npz
+# written by gunzip -k (the .csv.gz files are tracked)
+data/downstream_results/*.csv
+# demo outputs
+theory/urd_demo.pdf
+demo_diffusion/urd_diffusion.pdf
+.ipynb_checkpoints/

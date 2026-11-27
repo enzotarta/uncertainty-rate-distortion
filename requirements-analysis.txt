@@ -1,0 +1,6 @@
+# analysis/verify_claims.py, theory/check_theory_claims.py and the notebooks
+numpy
+scipy
+pandas
+matplotlib
+jupyter

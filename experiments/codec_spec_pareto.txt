@@ -1,0 +1,18 @@
+# tag,quality,ckpt_path
+# Vanilla bmshj2018 baselines
+vanilla_bmshj_q2,2,
+vanilla_bmshj_q3,3,
+vanilla_bmshj_q4,4,
+vanilla_bmshj_q5,5,
+vanilla_bmshj_q6,6,
+# Phi-aware bmshj2018 q-sweep at alpha=2
+phi_bmshj_q2_a2,2,data/codec_finetune/bmshj_q2_phi_a2.pth
+phi_bmshj_q3_a2,3,data/codec_finetune/bmshj_q3_phi_a2.pth
+phi_bmshj_q4_a2,4,data/codec_finetune/bmshj_q4_phi_a2.pth
+phi_bmshj_q5_a2,5,data/codec_finetune/bmshj_q5_phi_a2.pth
+phi_bmshj_q6_a2,6,data/codec_finetune/bmshj_q6_phi_a2.pth
+# Phi-aware bmshj2018 alpha-sweep at q=4
+phi_bmshj_q4_a0,4,data/codec_finetune/bmshj_q4_phi_a0.pth
+phi_bmshj_q4_a05,4,data/codec_finetune/bmshj_q4_phi_a0p5.pth
+phi_bmshj_q4_a1,4,data/codec_finetune/bmshj_q4_phi_a1.pth
+phi_bmshj_q4_a4,4,data/codec_finetune/bmshj_q4_phi_a4.pth

@@ -1,0 +1,2 @@
+# U2-Net saliency (rembg) needs numpy 2: install in a separate environment.
+rembg[gpu]

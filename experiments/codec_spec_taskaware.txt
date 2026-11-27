@@ -1,0 +1,24 @@
+# tag,quality,ckpt_path,family
+# Task-aware baseline (notebook 03, section 7): Balle2018 fine-tuned on DeepLabV3 cross-entropy
+# (beta=0.5; at q=4 only beta in {0.3, 0.7, 1.0} exist). The dense vanilla anchors and
+# the Phi-aware codecs are re-evaluated in the same run so all three share one environment.
+vanilla_q2,2,,bmshj
+vanilla_q2.5,2,data/codec_finetune/bmshj_vanilla_q2.5.pth,bmshj
+vanilla_q3,3,,bmshj
+vanilla_q3.5,3,data/codec_finetune/bmshj_vanilla_q3.5.pth,bmshj
+vanilla_q4,4,,bmshj
+vanilla_q4.5,4,data/codec_finetune/bmshj_vanilla_q4.5.pth,bmshj
+vanilla_q5,5,,bmshj
+vanilla_q5.5,5,data/codec_finetune/bmshj_vanilla_q5.5.pth,bmshj
+vanilla_q6,6,,bmshj
+phi_q2_a2,2,data/codec_finetune/bmshj_q2_phi_a2.pth,bmshj
+phi_q3_a2,3,data/codec_finetune/bmshj_q3_phi_a2.pth,bmshj
+phi_q4_a2,4,data/codec_finetune/bmshj_q4_phi_a2.pth,bmshj
+phi_q5_a2,5,data/codec_finetune/bmshj_q5_phi_a2.pth,bmshj
+task_q2_b05,2,data/codec_finetune/bmshj_q2_task_b05_lt10.pth,bmshj
+task_q3_b05,3,data/codec_finetune/bmshj_q3_task_b05_lt10.pth,bmshj
+task_q4_b03,4,data/codec_finetune/bmshj_q4_task_b03_lt10.pth,bmshj
+task_q4_b07,4,data/codec_finetune/bmshj_q4_task_b07_lt10.pth,bmshj
+task_q4_b10,4,data/codec_finetune/bmshj_q4_task_b10_lt10.pth,bmshj
+task_q5_b05,5,data/codec_finetune/bmshj_q5_task_b05_lt10.pth,bmshj
+task_q6_b05,6,data/codec_finetune/bmshj_q6_task_b05_lt10.pth,bmshj

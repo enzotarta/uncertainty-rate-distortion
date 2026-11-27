@@ -1,0 +1,14 @@
+# tag,quality,ckpt_path,family
+vanilla_q2,2,,bmshj
+vanilla_q2.5,2,data/codec_finetune/bmshj_vanilla_q2.5.pth,bmshj
+vanilla_q3,3,,bmshj
+vanilla_q3.5,3,data/codec_finetune/bmshj_vanilla_q3.5.pth,bmshj
+vanilla_q4,4,,bmshj
+vanilla_q4.5,4,data/codec_finetune/bmshj_vanilla_q4.5.pth,bmshj
+vanilla_q5,5,,bmshj
+vanilla_q5.5,5,data/codec_finetune/bmshj_vanilla_q5.5.pth,bmshj
+vanilla_q6,6,,bmshj
+phi_q2_a2,2,data/codec_finetune/bmshj_q2_phi_a2.pth,bmshj
+phi_q3_a2,3,data/codec_finetune/bmshj_q3_phi_a2.pth,bmshj
+phi_q4_a2,4,data/codec_finetune/bmshj_q4_phi_a2.pth,bmshj
+phi_q5_a2,5,data/codec_finetune/bmshj_q5_phi_a2.pth,bmshj

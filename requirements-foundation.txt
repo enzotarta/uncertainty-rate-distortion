@@ -1,0 +1,10 @@
+# Foundation-model experiments (Whisper, Qwen2.5, BLIP, CLIP, SAM2, DepthAnything-V2, Encodec).
+# The Whisper and GSM8K runs used Python 3.12 and torch 2.8.0 with the versions pinned below;
+# the versions used for the other runs were not recorded.
+transformers==5.21.0
+accelerate==1.15.0
+datasets==2.21.0
+librosa==0.11.0
+soundfile==0.14.0
+encodec
+sam2
